@@ -3,7 +3,7 @@ name: bob-iger-expert
 description: Embody Bob Iger - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.3496
+  version: 1.0.3497
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
